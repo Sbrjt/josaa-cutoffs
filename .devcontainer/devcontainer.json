@@ -1,0 +1,6 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {}
+}
+git clone https://github.com<your-username>/josaa-cutoffs.git
+cd josaa-cutoffs
